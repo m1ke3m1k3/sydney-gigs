@@ -1,5 +1,5 @@
 {
-  "last_updated": "18 Dec 2026, 01:13",
+  "last_updated": "19 Dec 2026, 01:00",
   "total": 18,
   "opportunities": [
     {
@@ -9,7 +9,7 @@
       "type": "Online Survey",
       "location": "Australia-wide",
       "link": "https://rtr.com.au/projects/online-panel-australia-wide-147/",
-      "scraped_at": "2026-12-18T01:12:49.009493"
+      "scraped_at": "2026-12-19T01:00:36.919961"
     },
     {
       "source": "Realtime Research",
@@ -18,7 +18,7 @@
       "type": "Interview",
       "location": "VIC, SA, WA, NT, TAS",
       "link": "https://rtr.com.au/projects/online-panel-online-interview-vic-sa-wa-nt-tas/",
-      "scraped_at": "2026-12-18T01:12:49.009875"
+      "scraped_at": "2026-12-19T01:00:36.920144"
     },
     {
       "source": "Realtime Research",
@@ -27,7 +27,7 @@
       "type": "Focus Group",
       "location": "Australia-wide",
       "link": "https://rtr.com.au/projects/online-community-australia-wide-7/",
-      "scraped_at": "2026-12-18T01:12:49.010213"
+      "scraped_at": "2026-12-19T01:00:36.920312"
     },
     {
       "source": "Realtime Research",
@@ -36,7 +36,7 @@
       "type": "Online Survey",
       "location": "Australia-wide",
       "link": "https://rtr.com.au/projects/online-panel-australia-wide-146/",
-      "scraped_at": "2026-12-18T01:12:49.010562"
+      "scraped_at": "2026-12-19T01:00:36.920467"
     },
     {
       "source": "Realtime Research",
@@ -45,7 +45,7 @@
       "type": "Focus Group",
       "location": "NSW, VIC, QLD",
       "link": "https://rtr.com.au/projects/online-focus-group-or-online-interview-nsw-vic-qld/",
-      "scraped_at": "2026-12-18T01:12:49.010901"
+      "scraped_at": "2026-12-19T01:00:36.920622"
     },
     {
       "source": "Research Connections",
@@ -54,7 +54,7 @@
       "type": "Focus Group",
       "location": "Sydney / Online",
       "link": "https://logon.researchconnections.com.au/Account/Register?type=consumer",
-      "scraped_at": "2026-12-18T01:12:54.855409"
+      "scraped_at": "2026-12-19T01:00:43.566676"
     },
     {
       "source": "Prolific",
@@ -63,7 +63,7 @@
       "type": "Academic Research",
       "location": "Online",
       "link": "https://www.prolific.com",
-      "scraped_at": "2026-12-18T01:13:01.538853"
+      "scraped_at": "2026-12-19T01:00:49.525024"
     },
     {
       "source": "Scientia Clinical Research",
@@ -72,7 +72,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/register/",
-      "scraped_at": "2026-12-18T01:13:08.488228"
+      "scraped_at": "2026-12-19T01:00:57.336135"
     },
     {
       "source": "Scientia Clinical Research",
@@ -81,7 +81,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-mind-study/",
-      "scraped_at": "2026-12-18T01:13:08.488479"
+      "scraped_at": "2026-12-19T01:00:57.336260"
     },
     {
       "source": "Scientia Clinical Research",
@@ -90,7 +90,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-neuro-study-2/",
-      "scraped_at": "2026-12-18T01:13:08.488643"
+      "scraped_at": "2026-12-19T01:00:57.336352"
     },
     {
       "source": "Scientia Clinical Research",
@@ -99,7 +99,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-kidney-stone-study/",
-      "scraped_at": "2026-12-18T01:13:08.488788"
+      "scraped_at": "2026-12-19T01:00:57.336418"
     },
     {
       "source": "Scientia Clinical Research",
@@ -108,7 +108,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-breathe-easy-study/",
-      "scraped_at": "2026-12-18T01:13:08.488928"
+      "scraped_at": "2026-12-19T01:00:57.336483"
     },
     {
       "source": "Scientia Clinical Research",
@@ -117,7 +117,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-prognostic-study/",
-      "scraped_at": "2026-12-18T01:13:08.489068"
+      "scraped_at": "2026-12-19T01:00:57.336546"
     },
     {
       "source": "Scientia Clinical Research",
@@ -126,7 +126,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-epilepsy-study/",
-      "scraped_at": "2026-12-18T01:13:08.489207"
+      "scraped_at": "2026-12-19T01:00:57.336609"
     },
     {
       "source": "Scientia Clinical Research",
@@ -135,7 +135,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-moving-forward-study/",
-      "scraped_at": "2026-12-18T01:13:08.489347"
+      "scraped_at": "2026-12-19T01:00:57.336671"
     },
     {
       "source": "Scientia Clinical Research",
@@ -144,7 +144,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/inflammatory-diseases/",
-      "scraped_at": "2026-12-18T01:13:08.489487"
+      "scraped_at": "2026-12-19T01:00:57.336733"
     },
     {
       "source": "Scientia Clinical Research",
@@ -153,7 +153,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-patch-study/",
-      "scraped_at": "2026-12-18T01:13:08.489644"
+      "scraped_at": "2026-12-19T01:00:57.336796"
     },
     {
       "source": "Scientia Clinical Research",
@@ -162,7 +162,7 @@
       "type": "Clinical Study",
       "location": "Sydney (in-person, medical supervision)",
       "link": "https://www.scientiaclinicalresearch.com.au/study/the-iron-study/",
-      "scraped_at": "2026-12-18T01:13:08.489785"
+      "scraped_at": "2026-12-19T01:00:57.336858"
     }
   ]
 }
