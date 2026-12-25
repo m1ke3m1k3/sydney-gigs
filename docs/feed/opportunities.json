@@ -1,25 +1,7 @@
 {
-  "last_updated": "24 Dec 2026, 02:15",
-  "total": 14,
+  "last_updated": "25 Dec 2026, 02:11",
+  "total": 1,
   "opportunities": [
-    {
-      "source": "Realtime Research",
-      "title": "Online Panel | Australia-wide",
-      "pay": "$100",
-      "type": "Online Survey",
-      "location": "Australia-wide",
-      "link": "https://rtr.com.au/projects/online-panel-australia-wide-147/",
-      "scraped_at": "2026-12-24T02:15:35.291384"
-    },
-    {
-      "source": "Research Connections",
-      "title": "Finding you greatrespondentsevery time...",
-      "pay": "$100",
-      "type": "Focus Group",
-      "location": "Sydney / Online",
-      "link": "https://logon.researchconnections.com.au/Account/Register?type=consumer",
-      "scraped_at": "2026-12-24T02:15:41.918604"
-    },
     {
       "source": "Prolific",
       "title": "Paid academic studies (registration required)",
@@ -27,106 +9,7 @@
       "type": "Academic Research",
       "location": "Online",
       "link": "https://www.prolific.com",
-      "scraped_at": "2026-12-24T02:15:48.505024"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "General Recruitment",
-      "pay": "$8,350",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/register/",
-      "scraped_at": "2026-12-24T02:15:55.638914"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Mind Study",
-      "pay": "$8,350",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-mind-study/",
-      "scraped_at": "2026-12-24T02:15:55.639036"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Neuro Study",
-      "pay": "$12,700",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-neuro-study-2/",
-      "scraped_at": "2026-12-24T02:15:55.639099"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Kidney Stone Study",
-      "pay": "$7,500",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-kidney-stone-study/",
-      "scraped_at": "2026-12-24T02:15:55.639160"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Breathe Easy Study",
-      "pay": "$4,850",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-breathe-easy-study/",
-      "scraped_at": "2026-12-24T02:15:55.639229"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Prognostic Study",
-      "pay": "$3,100",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-prognostic-study/",
-      "scraped_at": "2026-12-24T02:15:55.639289"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Epilepsy Study",
-      "pay": "$3,400",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-epilepsy-study/",
-      "scraped_at": "2026-12-24T02:15:55.639350"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Moving Forward Study",
-      "pay": "$13,200",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-moving-forward-study/",
-      "scraped_at": "2026-12-24T02:15:55.639408"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "Inflammatory Diseases",
-      "pay": "$6,950",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/inflammatory-diseases/",
-      "scraped_at": "2026-12-24T02:15:55.639467"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Patch Study",
-      "pay": "$9,250",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-patch-study/",
-      "scraped_at": "2026-12-24T02:15:55.639525"
-    },
-    {
-      "source": "Scientia Clinical Research",
-      "title": "The Iron Study",
-      "pay": "$9,450",
-      "type": "Clinical Study",
-      "location": "Sydney (in-person, medical supervision)",
-      "link": "https://www.scientiaclinicalresearch.com.au/study/the-iron-study/",
-      "scraped_at": "2026-12-24T02:15:55.639582"
+      "scraped_at": "2026-12-25T02:11:00.951205"
     }
   ]
 }
